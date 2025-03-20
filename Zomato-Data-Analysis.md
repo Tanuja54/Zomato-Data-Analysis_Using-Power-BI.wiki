@@ -4,8 +4,6 @@ Project Objective
 - Analyze sales distribution across various regions.
 - Provide actionable insights for business growth.
 
+Model view
 
-[ZOMATO Data Analysis Portfolio Project SQL.pptx](https://github.com/user-attachments/files/19374252/ZOMATO.Data.Analysis.Portfolio.Project.SQL.pptx)
-
-
-[ZOMATO Data Analysis Portfolio Project_PowerBI.pptx](https://github.com/user-attachments/files/19374254/ZOMATO.Data.Analysis.Portfolio.Project_PowerBI.pptx)
+![image](https://github.com/user-attachments/assets/540d7e42-3aa1-4328-b55a-f48807ae7322)
