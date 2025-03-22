@@ -65,6 +65,7 @@ _|Most popular dish:Chicken Biryani_
 
 2.Season
 
+![image](https://github.com/user-attachments/assets/33b3efac-d203-48cc-9c63-1009abb628b7)
 
 
 
