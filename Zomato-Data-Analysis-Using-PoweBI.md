@@ -6,14 +6,15 @@
 
 **Key Metrics**
 
-_Total Customers:33_
-_|Total Sales:3.14M_
-_|Total Orders:10K_
-_|No. of Items:23_
-_|Total Restaurants:61_
-_|Most popular dish:Chicken Biryani_
+**_Total Customers:33_**
+**_|Total Sales:3.14M_**
+**_|Total Orders:10K_**
+**_|No. of Items:23_**
+**_|Total Restaurants:61_**
+**_|Most popular dish:Chicken Biryani_**
 
 **Sales & Customer Insight**
+
 ![image](https://github.com/user-attachments/assets/27eab108-92be-44d4-8286-6849ec7b0268)
 
 
