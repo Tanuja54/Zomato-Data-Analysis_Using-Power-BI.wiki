@@ -4,10 +4,20 @@
 - Analyze sales distribution across various regions.
 - Provide actionable insights for business growth.
 
+Key Metrics:
+Total Customers: 33
+Total Sales: 3.14M
+Total Orders: 10K
+No. of Items: 23
+Total Restaurants: 61
 
 **Sales & Customer Insight**
 
 ![image](https://github.com/user-attachments/assets/f1cfdb92-abe7-4f06-b718-c9ebd58fdbf9)
+
+> The dashboard tracks 33 customers, generating total sales of 3.14M across 10K orders.
+> Mumbai leads in revenue generation with 1.52M.
+> Most popular dish: Chicken Biryani.
 
 **Delivery Efficiency** 
 
