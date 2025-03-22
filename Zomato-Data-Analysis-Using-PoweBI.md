@@ -6,10 +6,10 @@
 
 Key Metrics:
 Total Customers: 33
-Total Sales: 3.14M
-Total Orders: 10K
-No. of Items: 23
-Total Restaurants: 61
+|Total Sales: 3.14M
+|Total Orders: 10K
+|No. of Items: 23
+|Total Restaurants: 61
 
 **Sales & Customer Insight**
 
