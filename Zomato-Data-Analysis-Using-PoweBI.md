@@ -23,7 +23,18 @@
 ![image](https://github.com/user-attachments/assets/5acc1c54-7853-4bb5-a4ef-8ee4c0bb39fc)
 
 **Created Custom Measure**
+1.Most Frequently Order dish
+![image](https://github.com/user-attachments/assets/29180b82-43bc-4c7f-b41c-1b8c8c330f60)
 
-![image](https://github.com/user-attachments/assets/eb47ecd3-ff1d-4931-a934-285f33d76e42)
+
+2.Season
+![image](https://github.com/user-attachments/assets/a9af2754-71aa-458a-abd9-f3c3366fcdf4)
+
+
+3.Order timeslot
+![image](https://github.com/user-attachments/assets/d8606012-c077-4342-b503-370322e6e957)
+
+
+
 
 
