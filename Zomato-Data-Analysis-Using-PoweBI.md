@@ -57,12 +57,17 @@ _|Most popular dish:Chicken Biryani_
 
 ![image](https://github.com/user-attachments/assets/a7674d7e-7b68-433c-8b6d-3ab596bebc6d)
 
-![image](https://github.com/user-attachments/assets/06b758c0-2570-4d48-aff7-adf75ea0222f)
+![image](https://github.com/user-attachments/assets/219cc551-eef9-49b3-80ce-c111e514fbd1)
+
+
 
 
 
 2.Season
-![image](https://github.com/user-attachments/assets/a9af2754-71aa-458a-abd9-f3c3366fcdf4)
+
+
+
+
 
 
 3.Order timeslot
