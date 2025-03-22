@@ -19,7 +19,7 @@ _|Most popular dish:Chicken Biryani_
 
 * Here tracks 33 customers, generating total sales of 3.14M across 10K orders.
 * Mumbai leads in revenue generation with 1.52M.
-* March showed the highest sales growth (+23.49%), while April experienced the steepest decline (-15.49%).
+* March showed the highest sales growth (+23.49%), while February experienced the steepest decline (-15.49%).
 * The highest order volume occurs on weekdays (70.9%).
 ***
 
