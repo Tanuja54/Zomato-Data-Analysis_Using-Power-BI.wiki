@@ -44,13 +44,16 @@
 
 
 6.Sales Growth
+
 ![image](https://github.com/user-attachments/assets/4ec0ebe7-9210-4add-bde1-9096a9b6a6cd)
 
 
 7.Seasonal Demand
+
 ![image](https://github.com/user-attachments/assets/eccc5bb0-a548-4181-b5cb-b540ae52e5f2)
 
 8.Order Cancelled
+
 ![image](https://github.com/user-attachments/assets/420a2997-dfe9-4127-b5ec-3bec3ff92069)
 
 
