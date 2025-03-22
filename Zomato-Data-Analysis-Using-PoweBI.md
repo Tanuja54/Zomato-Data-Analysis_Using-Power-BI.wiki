@@ -10,14 +10,17 @@ Total Customers: 33
 |Total Orders: 10K
 |No. of Items: 23
 |Total Restaurants: 61
+|Most popular dish: Chicken Biryani
 
 **Sales & Customer Insight**
 
 ![image](https://github.com/user-attachments/assets/f1cfdb92-abe7-4f06-b718-c9ebd58fdbf9)
 
-> The dashboard tracks 33 customers, generating total sales of 3.14M across 10K orders.
+> Here tracks 33 customers, generating total sales of 3.14M across 10K orders.
 > Mumbai leads in revenue generation with 1.52M.
-> Most popular dish: Chicken Biryani.
+> March showed the highest sales growth (+23.49%), while April experienced the steepest decline (-15.49%).
+> The highest order volume occurs on weekdays (70.9%).
+
 
 **Delivery Efficiency** 
 
