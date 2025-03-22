@@ -23,6 +23,7 @@
 ![image](https://github.com/user-attachments/assets/5acc1c54-7853-4bb5-a4ef-8ee4c0bb39fc)
 
 **Created Custom Measure**
+
 1.Most Frequently Order dish
 ![image](https://github.com/user-attachments/assets/29180b82-43bc-4c7f-b41c-1b8c8c330f60)
 
@@ -35,6 +36,15 @@
 ![image](https://github.com/user-attachments/assets/d8606012-c077-4342-b503-370322e6e957)
 
 
+4.Rider rating
+![image](https://github.com/user-attachments/assets/aa3a89ee-f067-4eca-81f7-29c07ac19944)
+
+5.Previouse Month sales
+![image](https://github.com/user-attachments/assets/8cd4bdff-18a4-4e74-a9a5-098b29467f86)
+
+
+6.Sales Growth
+![image](https://github.com/user-attachments/assets/4ec0ebe7-9210-4add-bde1-9096a9b6a6cd)
 
 
 
