@@ -14,8 +14,8 @@ _|Total Restaurants:61_
 _|Most popular dish:Chicken Biryani_
 
 **Sales & Customer Insight**
+![image](https://github.com/user-attachments/assets/27eab108-92be-44d4-8286-6849ec7b0268)
 
-![image](https://github.com/user-attachments/assets/f1cfdb92-abe7-4f06-b718-c9ebd58fdbf9)
 
 * Here tracks 33 customers, generating total sales of 3.14M across 10K orders.
 * Mumbai leads in revenue generation with 1.52M.
