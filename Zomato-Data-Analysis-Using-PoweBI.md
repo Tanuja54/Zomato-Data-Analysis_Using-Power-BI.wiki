@@ -28,12 +28,12 @@ _|Most popular dish:Chicken Biryani_
 
 **Delivery Efficiency** 
 
-![image](https://github.com/user-attachments/assets/747f8e95-c525-4907-8411-7e94bd074e32)
+![image](https://github.com/user-attachments/assets/f4238357-b273-471f-a7ef-a1ea12e7f27f)
 
 
-* Zomato processed 9,975 orders, successfully completing 9,725 with a 91.8% success rate.
+* Zomato processed 10000 orders, successfully completing 9,750 with a 91.8% success rate.
 * Average delivery time is 39 minutes.
-* The highest number of orders occur in the morning (3,245).
+* The highest number of orders occur in the morning (3,249).
 
 ***
 
