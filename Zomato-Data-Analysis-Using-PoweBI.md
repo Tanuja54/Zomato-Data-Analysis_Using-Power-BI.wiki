@@ -55,6 +55,7 @@ _|Most popular dish:Chicken Biryani_
 
 1.Most Frequently Order dish
 ![image](https://github.com/user-attachments/assets/29180b82-43bc-4c7f-b41c-1b8c8c330f60)
+![image](https://github.com/user-attachments/assets/be40a132-f096-444b-8640-b2f18d7837b1)
 
 
 2.Season
