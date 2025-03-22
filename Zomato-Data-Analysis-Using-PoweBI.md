@@ -26,7 +26,7 @@ _|Most popular dish:Chicken Biryani_
 
 
 
-**Delivery Efficiency** 
+**Delivery Efficiency Insight** 
 
 ![image](https://github.com/user-attachments/assets/f4238357-b273-471f-a7ef-a1ea12e7f27f)
 
@@ -37,7 +37,7 @@ _|Most popular dish:Chicken Biryani_
 
 ***
 
-**Restaurant & Menu Performance**
+**Restaurant & Menu Performance Insight**
 
 ![image](https://github.com/user-attachments/assets/58be32ba-6c8c-45eb-9b4f-579c6e3da6f4)
 
