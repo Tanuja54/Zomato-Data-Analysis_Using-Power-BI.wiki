@@ -31,11 +31,19 @@ _|Most popular dish:Chicken Biryani_
 ![image](https://github.com/user-attachments/assets/747f8e95-c525-4907-8411-7e94bd074e32)
 
 
+* Zomato processed 9,975 orders, successfully completing 9,725 with a 91.8% success rate.
+* Average delivery time is 39 minutes.
+* The highest number of orders occur in the morning (3,245).
+
 ***
 
 **Restaurant & Menu Performance**
 
 ![image](https://github.com/user-attachments/assets/58be32ba-6c8c-45eb-9b4f-579c6e3da6f4)
+
+* Total of 61 restaurants analyzed, with Bengaluru having the highest restaurant count (20).
+* Top revenue-generating restaurants include Gajalee, Bademiya, and Indigo.
+* The most preferred time slot for orders is morning.
 
 ***
 
